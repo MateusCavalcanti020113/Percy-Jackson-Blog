@@ -1,0 +1,433 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Greek';
+  letter-spacing: 6px;
+
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.6s;
+}
+
+a :hover {
+
+  opacity: 10;
+}
+
+.logo {
+  font-size: 30px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+
+}
+
+nav {
+  font-size: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background-color: rgb(6, 6, 120);
+  height: 8vh;
+  box-shadow: 0px 2px 25px 4px black;
+}
+
+/* */
+
+nav .navelist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+#topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+
+
+nav .navelist li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+.logo {
+  font-family: 'Greek';
+  font-size: 24px;
+  color: white;
+  text-decoration: none;
+}
+
+.voltar-topo {
+  font-size: 16px;
+  padding: 8px 16px;
+  text-decoration: none;
+  color: white;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+
+
+/* */
+
+.accordion-item {
+  background-color: rgb(6, 6, 120, 0.6);
+  border: none;
+  border-top-left-radius: 0%;
+  border-top-right-radius: 0%;
+  box-shadow: 4px 4px 10px 4px black;
+}
+
+.accordion-button {
+  background-color: rgb(6, 6, 120, 0.6);
+  color: #fff;
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+
+}
+
+.accordion-body {
+  background-color: rgb(6, 6, 120, 0.2);
+}
+
+.accordion-button:not(.collapsed) {
+  box-shadow: none;
+}
+
+
+.carousel-control-next {
+  opacity: 0.1;
+}
+
+.carousel-control-prev {
+  opacity: 0.1;
+}
+
+
+/* fundo transparente do accordion*/
+
+.nav-list {
+  list-style: none;
+  display: flex;
+
+}
+
+.nav-list li {
+  letter-spacing: 8px;
+  margin-left: 100px;
+
+}
+
+a {
+  transition: transform 0.3s, text-shadow 0.3s;
+  text-shadow: 0 0 2px #00f, 0 0 10px #00f;
+  display: inline-block;
+
+}
+
+a:hover {
+  transform: scale(1.1);
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  z-index: 2;
+
+}
+
+
+
+/* hover dos deuses*/
+
+
+#zeus:hover {
+  border: 1px solid #0ff;
+  box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#hera:hover {
+  border: 1px solid rgb(170, 0, 255);
+  box-shadow: 0 0 10px rgb(170, 0, 255), 0 0 20px rgb(179, 0, 255);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#poseidon:hover {
+  border: 1px solid rgb(0, 255, 140);
+  box-shadow: 0 0 10px rgb(0, 255, 140), 0 0 20px rgb(0, 255, 140);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#demeter:hover {
+  border: 1px solid rgb(55, 255, 0);
+  box-shadow: 0 0 10px rgb(55, 255, 0), 0 0 20px rgb(55, 255, 0);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#ares:hover {
+  border: 1px solid rgba(255, 0, 0, 0.637);
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.637), 0 0 20px rgba(255, 0, 0, 0.637);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#atena:hover {
+  border: 1px solid rgb(255, 140, 0);
+  box-shadow: 0 0 10px rgb(255, 140, 0), 0 0 20px rgb(255, 140, 0);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#apolo:hover {
+  border: 1px solid rgb(255, 247, 0);
+  box-shadow: 0 0 10px rgb(255, 247, 0), 0 0 20px rgb(255, 247, 0);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#artemis:hover {
+  border: 1px solid rgb(228, 237, 234);
+  box-shadow: 0 0 10px rgb(228, 237, 234), 0 0 20px rgb(228, 237, 234);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#hefesto:hover {
+  border: 1px solid rgb(255, 0, 0);
+  box-shadow: 0 0 10px rgb(255, 0, 0), 0 0 20px rgb(255, 0, 0);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#afrodite:hover {
+  border: 1px solid rgb(255, 0, 183);
+  box-shadow: 0 0 10px rgb(255, 0, 183), 0 0 20px rgb(255, 0, 183);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#hermes:hover {
+  border: 1px solid rgb(187, 255, 0);
+  box-shadow: 0 0 10px rgb(187, 255, 0), 0 0 20px rgb(187, 255, 0);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#dionisio:hover {
+  border: 1px solid rgb(144, 0, 255);
+  box-shadow: 0 0 10px rgb(144, 0, 255), 0 0 20px rgb(144, 0, 255);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+#hades:hover {
+  border: 1px solid rgb(0, 0, 0);
+  box-shadow: 0 0 10px rgb(0, 0, 0), 0 0 20px rgb(0, 0, 0);
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+
+/* */
+
+
+
+
+
+.imgcentro:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  border-radius: 20px;
+
+}
+
+.imgcentro2:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  border-radius: 20px;
+}
+
+.imgcentro3:hover {
+  transform: scale(1.0);
+  box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  border-radius: 20px;
+}
+
+.imgcentro4:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  border-radius: 20px;
+}
+
+.tema {
+  display: flex;
+  padding-left: 5px;
+  justify-content: left;
+  align-items: left;
+  gap: 25px;
+  opacity: 0;
+  filter: blur(15px);
+  transition: all 0.7s;
+  transform: translateX(-100%);
+
+}
+
+
+
+
+.show {
+  opacity: 1;
+  filter: blur(0);
+  transition: all 0.7s;
+  transform: translateX(0);
+}
+
+
+.transição :nth-child(2) {
+  transition-delay: 400ms;
+
+}
+
+.transição :nth-child(3) {
+  transition-delay: 600ms;
+
+}
+
+.transição :nth-child(4) {
+  transition-delay: 800ms;
+
+}
+
+.transição :nth-child(5) {
+  transition-delay: 1000ms;
+
+}
+
+.transição {
+  display: flex;
+  gap: 20px;
+}
+
+
+
+.imgcentro {
+  width: 280px;
+  height: 400px;
+  z-index: 1;
+  position: relative;
+  border-radius: 20px;
+  border: 4px solid #ffffffc2;
+  box-shadow: 4px 4px 10px 4px black;
+  transition: 0.6s;
+}
+
+.imgcentro2 {
+  width: 280px;
+  height: 400px;
+  z-index: 1;
+  position: relative;
+  border-radius: 20px;
+  transition: 0.6s;
+}
+
+.imgcentro3 {
+
+  z-index: 1;
+  position: relative;
+  border-radius: 20px;
+  transition: 0.6s;
+}
+
+.imgcentro4 {
+  width: 280px;
+  height: 400px;
+  z-index: 1;
+  position: relative;
+  border-radius: 20px;
+  border: 4px solid #ffffffc2;
+  box-shadow: 4px 4px 10px 4px black;
+  transition: 0.6s;
+}
+
+
+.texto2 {
+  list-style: none;
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  background-color: rgb(6, 6, 120, 0.6);
+  color: #ffffffdb;
+  display: flex;
+  font-size: 25px;
+  letter-spacing: 4px;
+  border-radius: 20px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  text-align: left;
+  box-shadow: 4px 4px 10px 4px black;
+  padding-right: 0%;
+}
+
+.texto3 {
+  list-style: none;
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  background-color: rgb(6, 6, 120, 0.6);
+  color: #ffffffdb;
+  display: flex;
+  font-size: 25px;
+  letter-spacing: 4px;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 4px 4px 10px 4px black;
+  padding-right: 0%;
+}
+
+.texto4 {
+  letter-spacing: 4px;
+  color: #ffffffdb;
+  text-shadow: 0 0 10px #0ff;
+  background-color: rgb(6, 6, 120, 0.6);
+  font-size: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 4px 4px 10px 4px black;
+}
+
+
+
+.texto-final {
+  font-size: 20px;
+  text-align: center;
+  text-shadow: 0 0 0.7 10px #0ff;
+}
+
+
+
+
+.videofundo {
+  position: fixed;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+
+
+}
+
+.rodape {
+  background-color: rgb(6, 6, 120);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  box-shadow: 2px 0px 25px 4px black;
+}

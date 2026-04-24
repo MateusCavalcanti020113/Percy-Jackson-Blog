@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Greek';
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+
+
+.logo {
+    font-size: 30px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+
+}
+
+nav {
+    font-size: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(6, 6, 120);
+    height: 8vh;
+    box-shadow: 0px 2px 25px 4px black;
+}
+
+
+
+/* */
+
+nav .navelist {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+#topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+
+nav .navelist li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.logo {
+    font-family: 'Greek';
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+}
+
+.voltar-topo {
+    font-size: 16px;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+
+
+
+/* */
+
+.nav-list {
+    list-style: none;
+    display: flex;
+
+}
+
+.nav-list li {
+    letter-spacing: 8px;
+    margin-left: 100px;
+ 
+}
+
+a {
+    transition: transform 0.3s, text-shadow 0.3s;
+    text-shadow: 0 0 2px #00f, 0 0 10px #00f;
+    display: inline-block;
+
+}
+
+a:hover {
+    transform: scale(1.1);
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+}
+
+
+
+
+.tema {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+    opacity: 0;
+    filter: blur(20px);
+    transition: all 4s;
+    scale: 0.6;
+
+}
+
+
+.show {
+    opacity: 1;
+    filter: blur(0);
+    transition: all 4s;
+    transform: scale(1.6);
+
+
+}
+
+
+
+
+.imgcentro {
+    width: 900px;
+    height: auto;
+    z-index: 1;
+    position: relative;
+    transition: transform 0.9s ease;
+}
+
+.imgcentro:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+
+
+
+
+.videofundo {
+    
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+
+
+}
+
+.rodape {
+    background-color: rgb(6, 6, 120);
+    color: white;
+    text-align: center;
+    bottom: 100%;
+    padding: 15px 0;
+    box-shadow: 2px 0px 25px 4px black;
+}
